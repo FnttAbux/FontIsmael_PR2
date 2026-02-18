@@ -1,0 +1,53 @@
+html {
+    font-family: Verdana;
+}
+
+#imagenDireStraits {
+    position: relative;
+    width: 600px;
+}
+
+h1 {
+    color: #333;
+    font-size: 30px;
+}
+
+h2 {
+    color: #666;
+    font-size: 16px;
+}
+
+p, th, td, #colspan {
+    color: #000;
+    font-size: 12px;
+}
+
+table {
+    border-collapse: collapse;
+    border-color: black;
+}
+
+#tabla {
+    margin: 0px;
+    padding-left: 35px;
+    font-size: 14px;
+}
+
+th {
+    color: white;
+    background-color: #666;
+    padding: 14px;
+}
+td {
+    background-color: #fff;
+    padding: 12px;
+}
+
+#pie {
+    background-color: #ccc;
+}
+
+a {
+    color: blue;
+    font-size: 16px;
+}
